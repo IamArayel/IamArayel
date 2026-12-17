@@ -140,13 +140,13 @@
 
 ## 🔗 Connect with Me
 <p>
-  <a href="https://linkedin.com/in/anthonydegeilh">
+  <a target="_blank" href="https://linkedin.com/in/anthonydegeilh">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" /> LinkedIn
   </a> &nbsp;&nbsp;
   <br>
   <br>
-  <a href="https://anthonydegeilh.fr">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" /> anthonydegeilh.fr
+  <a target="_blank" href="https://anthonydegeilh.dev">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" /> anthonydegeilh.dev
   </a>
   <br>
   <br>
