@@ -146,12 +146,27 @@
   <br>
   <br>
   <a target="_blank" href="https://anthonydegeilh.dev">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" /> anthonydegeilh.dev
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />&nbsp;&nbsp; anthonydegeilh.dev
   </a>
   <br>
   <br>
-  <a href="https://www.buymeacoffee.com/arayel" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
+    <!--<a href="https://www.buymeacoffee.com/arayel" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>-->
+  <a href="https://www.buymeacoffee.com/arayel" target="_blank">
+    <img
+    src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/buy-me-a-coffee/default.svg"
+    alt="Buy Me A Coffee"
+    width="41"
+    height="41"
+    />&nbsp;&nbsp; Buy Me A Coffee
+  </a>
 </p>
+
+<img
+  src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/buy-me-a-coffee/default.svg"
+  alt="Buy Me A Coffee"
+  width="41"
+  height="41"
+/>
 
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
