@@ -4,6 +4,12 @@
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=IamArayel&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Application%20Designer%20Developer&descSize=18&descAlignY=55&textBg=false"/>
+  <img
+    src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/flag-re/circle.svg"
+    alt="Réunion"
+    width="200"
+    height="200"
+  />
 </p>
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=IamArayel">
@@ -15,6 +21,7 @@
 
 ## 📌 About Me
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Jetbrain+Mono&size=30&duration=2000&pause=500&color=34CF12&vCenter=true&multiline=true&repeat=false&width=700&height=100&lines=%F0%9F%94%B0+French+dev%2C+based+on+Reunion+Island.;%F0%9F%8C%B1+Learning+something+new+every+day.)](https://git.io/typing-svg)
+
 
 
 ## 📊 GitHub Stats & Trophies
@@ -161,12 +168,6 @@
   </a>
 </p>
 
-<img
-  src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/buy-me-a-coffee/default.svg"
-  alt="Buy Me A Coffee"
-  width="41"
-  height="41"
-/>
 
 <!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
