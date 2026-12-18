@@ -14,15 +14,8 @@
 <!-- <img src="https://i.pinimg.com/originals/06/60/ef/0660efe82fa3da42ed56eef013171835.gif" alt="Banner" width="100%"/> -->
 
 ## 📌 About Me
-<p align="center">
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=Jetbrain+Mono&size=30&duration=2000&pause=500&color=34CF12&vCenter=true&multiline=true&repeat=false&width=700&height=100&lines=%F0%9F%94%B0+French+dev%2C+based+on+Reunion+Island.;%F0%9F%8C%B1+Learning+something+new+every+day.)](https://git.io/typing-svg)
-  <img
-    src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/flag-re/circle.svg"
-    alt="Réunion"
-    width="200"
-    height="200"
-  />
-</p>
+
 
 
 ## 📊 GitHub Stats & Trophies
